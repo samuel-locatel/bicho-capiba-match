@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-25T12:00:00Z",
+  "source": "seed",
+  "pets": [
+    {
+      "id": "0b6f4c1e-3d2a-4f8b-9c51-7a1e2d3f4b01",
+      "nome": "Fredo",
+      "especie": "Coelho",
+      "raca": "SRD",
+      "cor": "Branco",
+      "sexo": "M",
+      "porte": "Pequeno",
+      "idadeAnos": 0.5,
+      "castrado": null,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [
+        "https://img.olx.com.br/images/41/414556825681361.webp",
+        "https://img.olx.com.br/images/38/384541102844771.webp",
+        "https://img.olx.com.br/images/40/402568104545068.webp"
+      ],
+      "vacinas": [],
+      "ong": {
+        "nome": "ONG Esperança",
+        "bairro": "Boa Viagem",
+        "cidade": "Recife",
+        "latitude": -8.119,
+        "longitude": -34.902
+      }
+    },
+    {
+      "id": "1c7a5d2f-4e3b-4a9c-8d62-8b2f3e4a5c02",
+      "nome": "Luna",
+      "especie": "Gato",
+      "raca": "Sem Raça Definida",
+      "cor": "Cinza",
+      "sexo": "F",
+      "porte": "Pequeno",
+      "idadeAnos": 1.0,
+      "castrado": true,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [
+        "https://adotar.com.br/upload/2025-10/animais_imagem1279271.jpg?w=700&format=webp",
+        "https://adotar.com.br/upload/2025-10/animais_imagem1279257.jpeg?w=700&format=webp",
+        "https://adotar.com.br/upload/2025-10/animais_imagem1279258.jpeg?w=700&format=webp"
+      ],
+      "vacinas": [],
+      "ong": {
+        "nome": "Amigos dos Animais",
+        "bairro": "Casa Forte",
+        "cidade": "Recife",
+        "latitude": -8.037,
+        "longitude": -34.919
+      }
+    },
+    {
+      "id": "2d8b6e3a-5f4c-4bad-9e73-9c3a4f5b6d03",
+      "nome": "Rex",
+      "especie": "Cachorro",
+      "raca": "Sem Raça Definida",
+      "cor": "Caramelo",
+      "sexo": "M",
+      "porte": "Medio",
+      "idadeAnos": 2.0,
+      "castrado": true,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [
+        "https://adotar.com.br/upload/2024-08/animais_imagem1147686.jpg?w=700&format=webp",
+        "https://adotar.com.br/upload/2024-08/animais_imagem1147679.jpg?w=700&format=webp",
+        "https://adotar.com.br/upload/2024-08/animais_imagem1147677.jpg?w=700&format=webp"
+      ],
+      "vacinas": [],
+      "ong": {
+        "nome": "Vida Animal",
+        "bairro": "Espinheiro",
+        "cidade": "Recife",
+        "latitude": -8.046,
+        "longitude": -34.897
+      }
+    },
+    {
+      "id": "3e9c7f4b-6a5d-4cbe-8f84-ad4b5a6c7e04",
+      "nome": "Spirit",
+      "especie": "Equino",
+      "raca": "Mangalarga",
+      "cor": "Marrom",
+      "sexo": "F",
+      "porte": "Grande",
+      "idadeAnos": 3.0,
+      "castrado": null,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [
+        "https://img.olx.com.br/images/26/261523349554190.webp",
+        "https://img.olx.com.br/images/33/339502344372916.webp",
+        "https://img.olx.com.br/images/35/351599702978777.webp"
+      ],
+      "vacinas": [],
+      "ong": {
+        "nome": "ONG Esperança",
+        "bairro": "Boa Viagem",
+        "cidade": "Recife",
+        "latitude": -8.119,
+        "longitude": -34.902
+      }
+    },
+    {
+      "id": "4fad8a5c-7b6e-4dcf-9a95-be5c6b7d8f05",
+      "nome": "Pipoca",
+      "especie": "Roedor",
+      "raca": "Porquinho-da-índia",
+      "cor": "Caramelo",
+      "sexo": "M",
+      "porte": "Pequeno",
+      "idadeAnos": 4.0,
+      "castrado": null,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [
+        "https://img.olx.com.br/images/47/471525572619343.webp",
+        "https://img.olx.com.br/images/52/528507938719798.webp",
+        "https://img.olx.com.br/images/49/497596817812559.webp"
+      ],
+      "vacinas": [],
+      "ong": {
+        "nome": "Vida Animal",
+        "bairro": "Espinheiro",
+        "cidade": "Recife",
+        "latitude": -8.046,
+        "longitude": -34.897
+      }
+    }
+  ]
+}

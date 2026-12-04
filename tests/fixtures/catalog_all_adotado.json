@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-25T12:00:00Z",
+  "source": "seed",
+  "pets": [
+    {
+      "raca": "Beagle",
+      "cor": "Preto",
+      "idadeAnos": 3,
+      "castrado": null,
+      "sociavelAnimal": null,
+      "sociavelPessoa": null,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Adotado",
+      "images": [],
+      "vacinas": [],
+      "ong": null,
+      "id": "p6",
+      "nome": "Bidu",
+      "especie": "Cachorro",
+      "sexo": "M",
+      "porte": "Medio"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# build
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# temporários dos scripts
+*.tmp

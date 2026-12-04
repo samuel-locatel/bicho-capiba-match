@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-25T12:00:00Z",
+  "source": "seed",
+  "pets": [
+    {
+      "raca": "SRD",
+      "cor": "Caramelo",
+      "idadeAnos": 4,
+      "castrado": true,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [
+        "https://example.com/rex1.jpg"
+      ],
+      "vacinas": [
+        "V10",
+        "Antirrábica"
+      ],
+      "ong": {
+        "nome": "Vida Animal",
+        "bairro": "Aflitos",
+        "cidade": "Recife",
+        "latitude": -8.04,
+        "longitude": -34.9
+      },
+      "id": "p1",
+      "nome": "Rex",
+      "especie": "Cachorro",
+      "sexo": "M",
+      "porte": "Medio"
+    },
+    {
+      "raca": "Siamês",
+      "cor": "Branco",
+      "idadeAnos": 2,
+      "castrado": true,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Pendente",
+      "images": [
+        "https://example.com/luna1.jpg"
+      ],
+      "vacinas": [
+        "V8"
+      ],
+      "ong": {
+        "nome": "Amigos dos Animais",
+        "bairro": "Casa Forte",
+        "cidade": "Recife",
+        "latitude": -8.037,
+        "longitude": -34.919
+      },
+      "id": "p2",
+      "nome": "Luna",
+      "especie": "Gato",
+      "sexo": "F",
+      "porte": "medio"
+    },
+    {
+      "raca": "Angorá",
+      "cor": "Branco",
+      "idadeAnos": null,
+      "castrado": null,
+      "sociavelAnimal": true,
+      "sociavelPessoa": false,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [],
+      "vacinas": [],
+      "ong": null,
+      "id": "p3",
+      "nome": "Fredo",
+      "especie": "Coelho",
+      "sexo": "M",
+      "porte": "Pequeno"
+    },
+    {
+      "raca": "Mangalarga",
+      "cor": "Marrom",
+      "idadeAnos": 8,
+      "castrado": null,
+      "sociavelAnimal": true,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": "Requer medicamentos diários",
+      "statusAnimal": "Disponivel",
+      "images": [],
+      "vacinas": [],
+      "ong": {
+        "nome": "ONG Esperança",
+        "bairro": "Boa Viagem",
+        "cidade": "Recife",
+        "latitude": -8.119,
+        "longitude": -34.902
+      },
+      "id": "p1",
+      "nome": "Spirit",
+      "especie": "Equino",
+      "sexo": "M",
+      "porte": "Grande"
+    },
+    {
+      "raca": null,
+      "cor": null,
+      "idadeAnos": 1,
+      "castrado": null,
+      "sociavelAnimal": false,
+      "sociavelPessoa": true,
+      "necessidadesEspeciais": null,
+      "statusAnimal": "Disponivel",
+      "images": [],
+      "vacinas": [],
+      "ong": {
+        "nome": "Amigos dos Animais",
+        "bairro": "Casa Forte",
+        "cidade": "Recife",
+        "latitude": -8.037,
+        "longitude": -34.919
+      },
+      "id": "p5",
+      "nome": "Pipoca",
+      "especie": "Roedor",
+      "sexo": "F",
+      "porte": "Pequeno"
+    }
+  ]
+}

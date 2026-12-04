@@ -1,0 +1,125 @@
+{
+  "http://back.test/api/animals?page=1&limit=100": {
+    "status": "OK",
+    "result": [
+      {
+        "uuid": "u-rex",
+        "nome": "Rex"
+      },
+      {
+        "uuid": "u-luna",
+        "nome": "Luna"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "lastPage": 2,
+      "total": 3,
+      "perPage": 100
+    },
+    "error": null
+  },
+  "http://back.test/api/animals?page=2&limit=100": {
+    "status": "OK",
+    "result": [
+      {
+        "uuid": "u-semporte",
+        "nome": "Sem Porte"
+      }
+    ],
+    "pagination": {
+      "page": 2,
+      "lastPage": 2,
+      "total": 3,
+      "perPage": 100
+    },
+    "error": null
+  },
+  "http://back.test/api/animals/u-rex": {
+    "status": "OK",
+    "error": null,
+    "result": {
+      "uuid": "u-rex",
+      "nome": "Rex",
+      "idade": "4",
+      "sexo": "M",
+      "porte": "Medio",
+      "dataNascimento": "2022-11-25",
+      "castrado": 1,
+      "necessidadesEspeciais": null,
+      "historia": "...",
+      "statusAnimal": "Disponivel",
+      "sociavelAnimal": 1,
+      "sociavelPessoa": 0,
+      "isLiked": false,
+      "cor": {
+        "nome": "Caramelo",
+        "hexadecimal": "#C68E17"
+      },
+      "raca": {
+        "nome": "Sem Raça Definida"
+      },
+      "especie": {
+        "nome": "Cachorro"
+      },
+      "fotos": [
+        {
+          "url": "https://img.example/rex1.webp"
+        },
+        {
+          "url": "ftp://ignorada"
+        }
+      ],
+      "ong": {
+        "nome": "Vida Animal",
+        "bairro": "Espinheiro",
+        "cidade": "Recife",
+        "estado": "PE",
+        "latitude": "-8.046000",
+        "longitude": "-34.897000"
+      }
+    }
+  },
+  "http://back.test/api/animals/u-luna": {
+    "status": "OK",
+    "error": null,
+    "result": {
+      "uuid": "u-luna",
+      "nome": "Luna",
+      "idade": "6 meses",
+      "sexo": "F",
+      "porte": "Pequeno",
+      "data_nascimento": null,
+      "castrado": null,
+      "necessidades_especiais": "  ",
+      "status_animal": "Pendente",
+      "sociavel_animal": "1",
+      "sociavel_pessoa": null,
+      "cor": "Cinza",
+      "raca": null,
+      "especie": "Gato",
+      "fotos": [],
+      "ong": {
+        "nome": "Amigos dos Animais",
+        "bairro": "Casa Forte",
+        "cidade": "Recife",
+        "latitude": "abc",
+        "longitude": null
+      }
+    }
+  },
+  "http://back.test/api/animals/u-semporte": {
+    "status": "OK",
+    "error": null,
+    "result": {
+      "uuid": "u-semporte",
+      "nome": "Sem Porte",
+      "sexo": "M",
+      "porte": null,
+      "statusAnimal": "Disponivel",
+      "especie": {
+        "nome": "Coelho"
+      }
+    }
+  }
+}
